@@ -1,8 +1,8 @@
 [
   {
     "id": "cam-beige",
-    "category": "Camisetas",
-    "name": "Camiseta Beige",
+    "category": "Camisas",
+    "name": "Camisa Polo de Pana Beige",
     "color": "Beige",
     "sizes": [
       "S",
@@ -10,17 +10,18 @@
       "L",
       "XL"
     ],
-    "tag": "Básico esencial",
-    "desc": "El básico que combina con todo. Un tono neutro para elevar tus outfits de todos los días.",
+    "tag": "Pana · Beige",
+    "desc": "Camisa polo de tela pana con textura acanalada y tono beige versátil.",
     "images": [
-      "assets/cam-beige-1.webp",
-      "assets/cam-beige-2.webp"
-    ]
+      "cam-beige-1.webp",
+      "cam-beige-2.webp"
+    ],
+    "price": 29.99
   },
   {
     "id": "cam-cafe",
-    "category": "Camisetas",
-    "name": "Camiseta Café",
+    "category": "Camisas",
+    "name": "Camisa Polo de Pana Café",
     "color": "Café",
     "sizes": [
       "S",
@@ -28,17 +29,18 @@
       "L",
       "XL"
     ],
-    "tag": "Tono tendencia",
-    "desc": "Un color con personalidad que combina con looks relajados y tonos tierra.",
+    "tag": "Pana · Café",
+    "desc": "Camisa polo de tela pana en tono café chocolate, con textura acanalada.",
     "images": [
-      "assets/cam-cafe-1.webp",
-      "assets/cam-cafe-2.webp"
-    ]
+      "cam-cafe-1.webp",
+      "cam-cafe-2.webp"
+    ],
+    "price": 29.99
   },
   {
     "id": "cam-negra-claro",
-    "category": "Camisetas",
-    "name": "Camiseta Negra · Logo Claro",
+    "category": "Camisas",
+    "name": "Camisa Polo de Pana Negra · Logo Claro",
     "color": "Negro",
     "sizes": [
       "S",
@@ -46,17 +48,18 @@
       "L",
       "XL"
     ],
-    "tag": "Todo terreno",
-    "desc": "Un básico negro con un detalle sutil para vestir con actitud sin exagerar.",
+    "tag": "Pana · Logo claro",
+    "desc": "Camisa polo negra de tela pana con detalle de logo claro.",
     "images": [
-      "assets/cam-negra-claro-1.webp",
-      "assets/cam-negra-claro-2.webp"
-    ]
+      "cam-negra-claro-1.webp",
+      "cam-negra-claro-2.webp"
+    ],
+    "price": 29.99
   },
   {
     "id": "cam-negra-rojo",
-    "category": "Camisetas",
-    "name": "Camiseta Negra · Logo Rojo",
+    "category": "Camisas",
+    "name": "Camisa Polo de Pana Negra · Logo Rojo",
     "color": "Negro",
     "sizes": [
       "S",
@@ -64,12 +67,13 @@
       "L",
       "XL"
     ],
-    "tag": "Detalle protagonista",
-    "desc": "El clásico negro con un acento rojo que marca la diferencia.",
+    "tag": "Pana · Logo rojo",
+    "desc": "Camisa polo negra de tela pana con detalle de logo rojo.",
     "images": [
-      "assets/cam-negra-rojo-1.webp",
-      "assets/cam-negra-rojo-2.webp"
-    ]
+      "cam-negra-rojo-1.webp",
+      "cam-negra-rojo-2.webp"
+    ],
+    "price": 29.99
   },
   {
     "id": "pan-azul",
