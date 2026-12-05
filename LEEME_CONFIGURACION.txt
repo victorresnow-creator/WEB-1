@@ -7,7 +7,22 @@ Instagram: https://www.instagram.com/black_clothes_ec/
 Facebook: https://www.facebook.com/719687647905308
 TikTok: https://www.tiktok.com/@jonthanbravo
 
-NOVEDADES
+NOVEDADES (diciembre 2026 — mejoras UI/UX)
+- Herramienta UI/UX Pro Max instalada en .claude/skills/ui-ux-pro-max (Claude Code la detecta sola).
+- Nuevo archivo mejoras-ui.css: contraste accesible (4.5:1), foco visible para teclado,
+  botones y tallas de al menos 44px, precios más visibles y textos más legibles en móvil.
+- Iconos SVG (Instagram, Facebook, TikTok, WhatsApp, bolsa) en lugar de símbolos/emoji.
+- Menú en móvil (antes no había navegación en teléfonos) y hero más corto para ver el titular antes.
+- Ficha de producto y carrito accesibles: el foco entra al abrir, Tab no se escapa y vuelve al cerrar.
+- Aviso junto a las tallas si el cliente olvida elegir una.
+- Reseñas: cambian cada 6 segundos y tienen botón de pausa.
+- Solo la foto principal se carga con prioridad; las demás se cargan al bajar (web más rápida).
+- Etiquetas para compartir el enlace (Open Graph) en WhatsApp/Facebook.
+
+Uso de la herramienta (opcional, requiere Python 3):
+  python3 .claude/skills/ui-ux-pro-max/scripts/search.py "consulta" --domain ux
+
+NOVEDADES ANTERIORES
 - Animaciones al desplazarse y pulso del WhatsApp en el detalle de producto.
 - Carga prioritaria de fotografías; 20 imágenes WebP enlazadas desde la raíz del repositorio.
 - 5% de descuento por pago anticipado en prendas (no incluye envío).
