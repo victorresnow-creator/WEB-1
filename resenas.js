@@ -11,7 +11,8 @@ const avatar=field('[data-review-avatar]');
 const counter=field('[data-review-counter]');
 const panel=field('.review-slide-shell');
 const dots=[...root.querySelectorAll('[data-review-dot]')];
-let index=0,timer=null,transition=null,visible=true;
+let index=0,timer=null,transition=null,visible=true,paused=false;
+const pauseBtn=root.querySelector('[data-review-pause]');
 const motion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function setSlide(next,animate){
   const n=(next+slides.length)%slides.length;
@@ -31,7 +32,9 @@ function setSlide(next,animate){
   if(animate&&!motion){panel.classList.add('is-changing');transition=setTimeout(apply,220)}else apply();
 }
 function stop(){if(timer){clearInterval(timer);timer=null}}
-function start(){stop();if(motion||!visible||document.hidden)return;timer=setInterval(()=>setSlide(index+1,true),3000)}
+function start(){stop();if(paused||motion||!visible||document.hidden)return;timer=setInterval(()=>setSlide(index+1,true),6000)}
+function setPaused(v){paused=v;if(pauseBtn){pauseBtn.setAttribute('aria-label',v?'Reanudar reseñas':'Pausar reseñas');pauseBtn.setAttribute('aria-pressed',String(v));const u=pauseBtn.querySelector('use');if(u)u.setAttribute('href',v?'#i-play':'#i-pause')}v?stop():start()}
+if(pauseBtn){if(motion){setPaused(true)}pauseBtn.addEventListener('click',()=>setPaused(!paused))}
 function select(next){setSlide(next,true);start()}
 root.querySelector('[data-review-prev]').addEventListener('click',()=>select(index-1));
 root.querySelector('[data-review-next]').addEventListener('click',()=>select(index+1));
