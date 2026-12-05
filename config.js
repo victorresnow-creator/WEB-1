@@ -21,7 +21,15 @@ window.BLACK_STORE_CONFIG = {
     "pan-azul": 33.99,
     "pan-habano": 32.99,
     "pan-beige": 31.99,
-    "pan-negro": 34.99
+    "pan-negro": 34.99,
+    // Jeans (catálogo diciembre 2026): $39.99
+    "jean-acid-azul": 39.99,
+    "jean-ice-blue": 39.99,
+    "jean-wide-azul": 39.99,
+    "jean-slim-celeste": 39.99,
+    "jean-baggy-negro": 39.99,
+    "jean-slim-indigo": 39.99,
+    "jean-baggy-gris": 39.99
   },
   textoPromocion: "Pago anticipado: 5% de descuento sobre las prendas. Pago contra entrega disponible sujeto a cobertura.",
   costoEnvio: "Se confirma según destino al realizar el pedido."

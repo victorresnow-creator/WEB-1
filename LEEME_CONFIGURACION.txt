@@ -7,6 +7,16 @@ Instagram: https://www.instagram.com/black_clothes_ec/
 Facebook: https://www.facebook.com/719687647905308
 TikTok: https://www.tiktok.com/@jonthanbravo
 
+JEANS (nuevo, diciembre 2026) — $39.99, tallas 30, 32, 34, 38, 40
+- Jean Baggy Acid Wash Azul (jean-acid-azul-1.webp)
+- Jean Baggy Ice Blue (jean-ice-blue-1.webp)
+- Jean Wide-Leg Azul Vintage (jean-wide-azul-1.webp)
+- Jean Slim Celeste Rasgado (jean-slim-celeste-1.webp)
+- Jean Baggy Negro Desgastado (jean-baggy-negro-1.webp)
+- Jean Slim Índigo Multi-Rip (jean-slim-indigo-1.webp)
+- Jean Baggy Gris Desgastado (jean-baggy-gris-1.webp)
+Los productos se editan en productos-data.js y los precios en config.js.
+
 TEMA NAVIDEÑO (navidad.css + navidad.js)
 - Nieve en alta definición (se dibuja a la resolución real de la pantalla) y guirnalda de luces bajo el menú.
 - "FELIZ NAVIDAD" en la barra superior y botón con copo (abajo a la izquierda) para apagar/encender la nieve.

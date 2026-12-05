@@ -158,5 +158,138 @@
       "assets/pan-negro-2.webp",
       "assets/pan-negro-3.webp"
     ]
+  },
+  {
+    "id": "jean-acid-azul",
+    "category": "Jeans",
+    "name": "Jean Baggy Acid Wash Azul",
+    "color": "Azul ácido",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "tag": "Acid wash",
+    "desc": "Jean de corte amplio en denim azul con lavado efecto ácido de alto contraste y acabado marmoleado. Estilo urbano de inspiración vintage.",
+    "images": [
+      "jean-acid-azul-1.webp"
+    ],
+    "price": 39.99
+  },
+  {
+    "id": "jean-ice-blue",
+    "category": "Jeans",
+    "name": "Jean Baggy Ice Blue",
+    "color": "Azul hielo",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "tag": "Lavado mármol",
+    "desc": "Denim azul hielo con lavado efecto mármol de alto contraste, textura vintage y corte amplio para un estilo urbano relajado.",
+    "images": [
+      "jean-ice-blue-1.webp"
+    ],
+    "price": 39.99
+  },
+  {
+    "id": "jean-wide-azul",
+    "category": "Jeans",
+    "name": "Jean Wide-Leg Azul Vintage",
+    "color": "Azul medio",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "tag": "Wide-leg",
+    "desc": "Jean azul medio con lavado vintage, silueta amplia tipo wide-leg, cinco bolsillos y herrajes metálicos.",
+    "images": [
+      "jean-wide-azul-1.webp"
+    ],
+    "price": 39.99
+  },
+  {
+    "id": "jean-slim-celeste",
+    "category": "Jeans",
+    "name": "Jean Slim Celeste Rasgado",
+    "color": "Azul claro",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "tag": "Corte slim",
+    "desc": "Jean azul lavado claro, corte slim y detalles rasgados con acabado desgastado. Un estilo urbano fácil de combinar.",
+    "images": [
+      "jean-slim-celeste-1.webp"
+    ],
+    "price": 39.99
+  },
+  {
+    "id": "jean-baggy-negro",
+    "category": "Jeans",
+    "name": "Jean Baggy Negro Desgastado",
+    "color": "Negro lavado",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "tag": "Básico urbano",
+    "desc": "Denim negro lavado con corte relajado, acabado desgastado y roturas rasgadas en el frente. Un básico urbano de estilo vintage.",
+    "images": [
+      "jean-baggy-negro-1.webp"
+    ],
+    "price": 39.99
+  },
+  {
+    "id": "jean-slim-indigo",
+    "category": "Jeans",
+    "name": "Jean Slim Índigo Multi-Rip",
+    "color": "Índigo oscuro",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "tag": "Roturas frontales",
+    "desc": "Jean de denim azul índigo oscuro, corte slim y múltiples roturas horizontales en el frente, con lavado profundo y acabado desgastado.",
+    "images": [
+      "jean-slim-indigo-1.webp"
+    ],
+    "price": 39.99
+  },
+  {
+    "id": "jean-baggy-gris",
+    "category": "Jeans",
+    "name": "Jean Baggy Gris Desgastado",
+    "color": "Gris carbón",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "tag": "Fit amplio",
+    "desc": "Jean de denim gris carbón lavado, silueta amplia tipo baggy y roturas horizontales con hilos deshilachados. Diseño de cinco bolsillos.",
+    "images": [
+      "jean-baggy-gris-1.webp"
+    ],
+    "price": 39.99
   }
 ]
