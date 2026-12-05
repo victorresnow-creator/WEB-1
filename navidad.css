@@ -1,0 +1,31 @@
+/* =====================================================================
+   BLACK CLOTHES EC — Tema navideño (nieve + luces)
+   Se activa/desactiva desde config.js → navidad / navidadHasta.
+   ===================================================================== */
+
+/* ---------- Guirnalda de luces (SVG vectorial, nítida a cualquier resolución) ---------- */
+.xmas-lights{position:absolute;left:0;right:0;top:100%;height:34px;pointer-events:none;z-index:1;overflow:hidden}
+.xmas-lights svg{display:block;width:100%;height:100%;overflow:visible}
+.xmas-wire{fill:none;stroke:#2b2622;stroke-width:1.6;stroke-linecap:round}
+.xmas-bulb .halo{transform-box:fill-box;transform-origin:center}
+.xmas-bulb .glass,.xmas-bulb .halo{animation:xmasTwinkle var(--tw,2.6s) ease-in-out var(--d,0s) infinite}
+@keyframes xmasTwinkle{0%,100%{opacity:1}50%{opacity:.45}}
+.mobile-menu{z-index:2}
+
+/* ---------- Nieve ---------- */
+.xmas-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30;transition:opacity .4s ease}
+.xmas-snow.off{opacity:0}
+
+/* ---------- Botón para activar/desactivar la nieve ---------- */
+.xmas-toggle{position:fixed;left:19px;bottom:19px;z-index:21;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff3d;background:#1b1a18;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px #0005;cursor:pointer;transition:background .2s,transform .2s}
+.xmas-toggle:hover{background:#3d2f24;transform:translateY(-2px)}
+.xmas-toggle svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.xmas-toggle[aria-pressed="false"]{color:#9c958b}
+.xmas-toggle[aria-pressed="false"]:after{content:'';position:absolute;width:26px;height:2px;background:currentColor;transform:rotate(-45deg);border-radius:2px}
+body.modal-open .xmas-toggle{opacity:0;pointer-events:none}
+
+/* ---------- Detalle festivo en la barra superior ---------- */
+.announce .xmas-greeting{color:#f3c56b;font-weight:800;margin:0}
+
+@media(max-width:520px){.xmas-lights{height:28px}.xmas-toggle{left:10px;bottom:10px;width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.xmas-bulb .glass,.xmas-bulb .halo{animation:none}}

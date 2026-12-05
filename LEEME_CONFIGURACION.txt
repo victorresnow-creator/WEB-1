@@ -7,6 +7,12 @@ Instagram: https://www.instagram.com/black_clothes_ec/
 Facebook: https://www.facebook.com/719687647905308
 TikTok: https://www.tiktok.com/@jonthanbravo
 
+TEMA NAVIDEÑO (navidad.css + navidad.js)
+- Nieve en alta definición (se dibuja a la resolución real de la pantalla) y guirnalda de luces bajo el menú.
+- "FELIZ NAVIDAD" en la barra superior y botón con copo (abajo a la izquierda) para apagar/encender la nieve.
+- Se apaga sola el 7 de enero de 2027. Para quitarla antes: en config.js pon  navidad: false
+- Respeta la opción "reducir movimiento" del teléfono/PC y se pausa si la pestaña no está visible.
+
 NOVEDADES (diciembre 2026 — mejoras UI/UX)
 - Herramienta UI/UX Pro Max instalada en .claude/skills/ui-ux-pro-max (Claude Code la detecta sola).
 - Nuevo archivo mejoras-ui.css: contraste accesible (4.5:1), foco visible para teclado,

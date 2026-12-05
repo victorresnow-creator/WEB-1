@@ -9,6 +9,9 @@ window.BLACK_STORE_CONFIG = {
   pagoContraEntrega: true,
   empresaEnvios: "Servientrega",
   ciudad: "Guayaquil",
+  // Tema navideño (nieve + luces). Pon false para quitarlo; se apaga solo en la fecha navidadHasta.
+  navidad: true,
+  navidadHasta: "2027-01-07",
   // Precio confirmado de las cuatro camisas polo de pana: $29.99.
   precios: {
     "cam-beige": 29.99,
