@@ -166,3 +166,8 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .pack a,.payment-offer-banner a,.ship-trust a{display:inline-flex;align-items:center;min-height:44px;padding-bottom:4px}
 .pack a:hover,.payment-offer-banner a:hover,.ship-trust a:hover{color:var(--color-accent-text)}
 .pack.feature a:hover,.payment-offer-banner a:hover{color:#f0c9a0}
+
+/* ---------- Etiqueta "Nuevo" en el filtro de Jeans ---------- */
+.filter-new{display:inline-block;margin-left:6px;padding:2px 6px;background:#a2361c;color:#fff;font-size:10px;letter-spacing:.6px;border-radius:2px;vertical-align:1px}
+.filter.active .filter-new{background:#f0b27a;color:#1b1a18}
+.product[data-cat="Jeans"] .product-photo img{object-position:50% 72%}
