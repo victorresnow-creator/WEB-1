@@ -291,5 +291,120 @@
       "jean-baggy-gris-1.webp"
     ],
     "price": 39.99
+  },
+  {
+    "id": "pan-mafia",
+    "category": "Pantalones",
+    "name": "Pantalón Baggy Luxury Style Mafia",
+    "color": "8 colores",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "tag": "Doble botón · Pinzas",
+    "desc": "Pantalón de silueta baggy con doble botón frontal, correa decorativa, pinzas delanteras y pretina posterior elástica. Un diseño pensado para destacar.",
+    "images": [
+      "pan-mafia-beige.webp",
+      "pan-mafia-azul.webp",
+      "pan-mafia-gris-oscuro.webp",
+      "pan-mafia-gris-claro.webp",
+      "pan-mafia-cafe-oscuro.webp",
+      "pan-mafia-cafe-claro.webp",
+      "pan-mafia-blanco.webp",
+      "pan-mafia-negro.webp"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#d8c9b8",
+        "image": "pan-mafia-beige.webp"
+      },
+      {
+        "name": "Azul marino",
+        "hex": "#17264d",
+        "image": "pan-mafia-azul.webp"
+      },
+      {
+        "name": "Gris oscuro",
+        "hex": "#55565a",
+        "image": "pan-mafia-gris-oscuro.webp"
+      },
+      {
+        "name": "Gris claro",
+        "hex": "#c7c9cc",
+        "image": "pan-mafia-gris-claro.webp"
+      },
+      {
+        "name": "Café oscuro",
+        "hex": "#55301f",
+        "image": "pan-mafia-cafe-oscuro.webp"
+      },
+      {
+        "name": "Café claro",
+        "hex": "#c9a477",
+        "image": "pan-mafia-cafe-claro.webp"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f2",
+        "image": "pan-mafia-blanco.webp"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111",
+        "image": "pan-mafia-negro.webp"
+      }
+    ],
+    "price": null
+  },
+  {
+    "id": "pan-luxury",
+    "category": "Pantalones",
+    "name": "Pantalón Baggy Luxury",
+    "color": "5 colores",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "tag": "Cintura elástica",
+    "desc": "Pantalón de corte baggy, pierna amplia y cintura elástica con cordón ajustable. Una silueta cómoda para un look relajado.",
+    "note": "Las fotos corresponden al color negro. Pide por WhatsApp fotos de los demás colores.",
+    "images": [
+      "pan-luxury-negro-1.webp",
+      "pan-luxury-negro-2.webp"
+    ],
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#111111",
+        "image": "pan-luxury-negro-1.webp"
+      },
+      {
+        "name": "Azul",
+        "hex": "#243e66"
+      },
+      {
+        "name": "Gris",
+        "hex": "#80858a"
+      },
+      {
+        "name": "Verde",
+        "hex": "#46563b"
+      },
+      {
+        "name": "Beige",
+        "hex": "#cdbb9b"
+      }
+    ],
+    "price": 30
   }
 ]

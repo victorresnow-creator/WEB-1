@@ -22,6 +22,8 @@ window.BLACK_STORE_CONFIG = {
     "pan-habano": 32.99,
     "pan-beige": 31.99,
     "pan-negro": 34.99,
+    // Pantalones baggy: Luxury $30; Style Mafia sin precio fijo (se muestra «Consultar precio»)
+    "pan-luxury": 30,
     // Jeans (catálogo diciembre 2026): $39.99
     "jean-acid-azul": 39.99,
     "jean-ice-blue": 39.99,
