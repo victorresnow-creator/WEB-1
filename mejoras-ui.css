@@ -179,3 +179,44 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 #colorName{color:var(--color-muted-fg);font-weight:700;text-transform:none;letter-spacing:0}
 .modal-note{font-size:13px!important;background:#f1ebe1;padding:10px 12px;margin:0 0 6px}
 .thumbs{flex-wrap:wrap}
+
+/* =====================================================================
+   Página más directa: menos texto, productos primero
+   ===================================================================== */
+.hero.hero-compact{min-height:0;grid-template-columns:50% 50%}
+.hero-compact .hero-copy{padding-top:56px;padding-bottom:56px}
+.hero-compact h1{margin:0 0 22px}
+.hero-compact .hero-lead{font-size:17px;max-width:380px;margin:0 0 26px;color:var(--color-muted-fg)}
+.hero-compact .hero-img{min-height:520px;height:min(62vh,600px)}
+.catalog{padding-top:64px}
+.top.top-compact{margin-bottom:22px}
+.top-compact h2{margin:0;font-size:clamp(44px,5vw,76px)}
+/* Franja de pagos y envíos */
+.info-strip{background:#1b1a18;color:#f2ede5;padding:26px 0}
+.info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.info-item{display:flex;align-items:center;gap:14px;min-height:52px}
+.info-item>.icon,.info-pct{width:42px;height:42px;flex:none;border:1px solid #6a5d50;border-radius:50%;padding:10px;color:#d8ba9e}
+.info-pct{display:grid;place-items:center;padding:0;font:600 14px Oswald,sans-serif}
+.info-item strong{display:block;font-size:14px;letter-spacing:.3px}
+.info-item span{display:block;font-size:13px;color:#c2b9ae;margin-top:2px}
+.info-cta{border:1px solid #3d3832;padding:8px 14px 8px 8px;transition:background .2s,border-color .2s}
+.info-cta:hover{background:#2a2622;border-color:#6a5d50}
+.info-cta>.icon{background:var(--color-wa);border-color:var(--color-wa);color:#fff}
+.editorial-copy .display{margin-bottom:28px}
+.faq{padding-top:70px;padding-bottom:70px}
+@media(max-width:1000px){.info-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){
+  .hero.hero-compact{grid-template-columns:1fr}
+  .hero-compact .hero-img{height:46vh;min-height:300px}
+  .hero-compact .hero-copy{padding:30px 22px 38px}
+  .catalog{padding-top:44px}
+}
+@media(max-width:520px){
+  .hero-compact .hero-img{height:38vh;min-height:260px}
+  .hero-compact h1{font-size:clamp(44px,12vw,56px);margin-bottom:14px}
+  .hero-compact .hero-lead{font-size:15px;margin-bottom:20px}
+  .info-grid{grid-template-columns:1fr;gap:12px}
+}
+html[data-theme="dark"] .info-strip{background:#0d0c0b}
+.hero-compact .hero-lead{line-height:1.5}
+@media(max-width:520px){.hero-compact .hero-img{height:32vh;min-height:230px}.hero-compact .photo-label{display:none}.hero-compact h1{font-size:clamp(40px,11vw,50px)}}

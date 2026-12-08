@@ -7,6 +7,12 @@ Instagram: https://www.instagram.com/black_clothes_ec/
 Facebook: https://www.facebook.com/719687647905308
 TikTok: https://www.tiktok.com/@jonthanbravo
 
+PÁGINA SIMPLIFICADA (8 de diciembre 2026)
+- Orden: portada corta → productos → franja de pagos y envíos → look → preguntas → cierre.
+- Retiradas las secciones de texto (marca, combos, pagos, envíos detallados, pasos y reseñas de ejemplo).
+  Los archivos resenas.js y resenas.css siguen en el repo por si se quieren recuperar.
+- El menú lleva directo a Pantalones, Jeans o Camisas (activa el filtro).
+
 PANTALONES BAGGY (8 de diciembre 2026)
 - Pantalón Baggy Luxury Style Mafia: 8 colores con foto (pan-mafia-*.webp), tallas 30–42, «Consultar precio».
   Para ponerle precio añade en config.js →  "pan-mafia": 00.00
