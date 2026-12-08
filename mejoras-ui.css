@@ -227,3 +227,55 @@ html[data-theme="dark"] .info-strip{background:#0d0c0b}
 .floating-wa .wa-glyph{border:0;width:auto;height:auto}
 .floating-wa .wa-glyph .icon{width:28px;height:28px}
 @media(max-width:520px){.floating-wa{width:50px;height:50px;right:12px;bottom:12px}.floating-wa .wa-glyph .icon{width:25px;height:25px}}
+
+/* ===== Pulido visual (dic 2026) ===== */
+/* Barra superior en una línea */
+.announce{white-space:nowrap;overflow:hidden}
+@media(max-width:520px){.announce .ann-x{display:none}.announce{font-size:10px;letter-spacing:.3px}.announce span{margin:0 8px}}
+
+/* Filtros como píldoras; en móvil una sola fila deslizable */
+.filters{gap:10px;margin-bottom:34px}
+.filter{border-radius:999px;padding:10px 20px;border-color:#cbc5ba;letter-spacing:1.2px;display:inline-flex;align-items:center;gap:8px}
+.filter.active{box-shadow:0 6px 16px #1b1a1826}
+.filter-new{border-radius:999px}
+@media(max-width:800px){.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -20px 26px;padding:2px 20px 6px;scroll-snap-type:x proximity}.filters::-webkit-scrollbar{display:none}.filter{flex:none;scroll-snap-align:start}}
+
+/* Tarjetas de producto más limpias */
+.product{display:flex;flex-direction:column}
+.product-photo{border-radius:4px;background:#e4e0d8}
+.product-photo img{transition:transform .6s cubic-bezier(.2,.7,.1,1),opacity .45s ease}
+.product-photo .pic-alt{position:absolute;inset:0;width:100%;opacity:0}
+@media(hover:hover){.product-photo:hover .pic-alt{opacity:1}}
+.product-photo::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px #1b1a180f;border-radius:inherit}
+.product-badge{top:10px;left:10px;font-size:9.5px;padding:7px 10px;border-radius:999px;background:#fbfaf6e6;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#1b1a18}
+.product-copy{flex:1;display:flex;flex-direction:column;padding:16px 2px 4px}
+.product-copy small{font-size:10.5px;letter-spacing:1.4px}
+.product-copy h3{font-size:21px;letter-spacing:.2px;margin:7px 0 12px}
+.product-row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.product-copy .price{font:600 21px/1 Oswald,sans-serif;color:#1b1a18;letter-spacing:.3px}
+.product-row .quick{flex:none;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;justify-content:center;align-items:center;border:1px solid #1b1a18;background:transparent;color:#1b1a18;transition:background .2s,color .2s,transform .2s}
+.product-row .quick .icon{width:18px;height:18px}
+.product-row .quick:hover{background:#1b1a18;color:#fff;transform:scale(1.06)}
+.product-row .quick:focus-visible{outline:2px solid #ad8765;outline-offset:3px}
+@media(max-width:520px){.product-copy h3{font-size:17px;margin:6px 0 10px}.product-copy .price{font-size:18px}.product-copy small{font-size:9.5px;letter-spacing:1px}.product-row .quick{width:40px;height:40px;min-height:40px}.product-badge{font-size:8.5px;padding:6px 8px}}
+html[data-theme="dark"] .product-copy .price{color:var(--color-fg)}
+html[data-theme="dark"] .product-row .quick{border-color:#ece7df;color:#ece7df}
+html[data-theme="dark"] .product-row .quick:hover{background:#ece7df;color:#141312}
+html[data-theme="dark"] .product-photo{background:#26241f}
+html[data-theme="dark"] .product-badge{background:#141312d9;color:#f2ede5}
+html[data-theme="dark"] .filter{border-color:#4a463f}
+.info-item .info-pct{display:grid;place-items:center;margin:0;font:600 14px/1 Oswald,sans-serif;color:#d8ba9e;letter-spacing:0}
+@media(max-width:520px){
+  .announce .xmas-greeting,.announce .xmas-greeting+span{display:none}
+  .info-strip{padding:20px 0}
+  .info-grid{grid-template-columns:1fr 1fr;gap:16px 12px}
+  .info-item{gap:10px;align-items:flex-start}
+  .info-item>.icon,.info-item .info-pct{width:36px;height:36px;padding:8px}
+  .info-item .info-pct{padding:0;font-size:12px}
+  .info-item strong{font-size:12.5px;line-height:1.25}
+  .info-item span{font-size:11.5px}
+  .info-cta{grid-column:1/-1;align-items:center;padding:8px 12px 8px 8px}
+  .editorial-copy{padding:48px 22px}
+  .editorial h2{margin:0 0 22px}
+  .faq{padding-top:56px;padding-bottom:56px}
+}
