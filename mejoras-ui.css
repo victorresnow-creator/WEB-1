@@ -171,3 +171,11 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .filter-new{display:inline-block;margin-left:6px;padding:2px 6px;background:#a2361c;color:#fff;font-size:10px;letter-spacing:.6px;border-radius:2px;vertical-align:1px}
 .filter.active .filter-new{background:#f0b27a;color:#1b1a18}
 .product[data-cat="Jeans"] .product-photo img{object-position:50% 72%}
+
+/* ---------- Selector de color en la ficha ---------- */
+.colors{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}
+.colors .swatch{width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:var(--sw);box-shadow:0 0 0 1px #b9b2a6;padding:0;cursor:pointer;transition:box-shadow var(--dur)}
+.colors .swatch[aria-pressed="true"]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--color-fg)}
+#colorName{color:var(--color-muted-fg);font-weight:700;text-transform:none;letter-spacing:0}
+.modal-note{font-size:13px!important;background:#f1ebe1;padding:10px 12px;margin:0 0 6px}
+.thumbs{flex-wrap:wrap}

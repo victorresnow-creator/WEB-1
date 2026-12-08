@@ -7,6 +7,16 @@ Instagram: https://www.instagram.com/black_clothes_ec/
 Facebook: https://www.facebook.com/719687647905308
 TikTok: https://www.tiktok.com/@jonthanbravo
 
+PANTALONES BAGGY (8 de diciembre 2026)
+- Pantalón Baggy Luxury Style Mafia: 8 colores con foto (pan-mafia-*.webp), tallas 30–42, «Consultar precio».
+  Para ponerle precio añade en config.js →  "pan-mafia": 00.00
+- Pantalón Baggy Luxury: $30, 5 colores (foto solo del negro), tallas 30–40.
+- La ficha tiene selector de color; el color elegido va al carrito y al mensaje de WhatsApp.
+
+MODO OSCURO Y FAVICON
+- Botón sol/luna en el menú (tema-oscuro.css). Recuerda la elección; si no hay elección, sigue al sistema.
+- Favicon de hachas cruzadas: favicon.svg, favicon-32.png y apple-touch-icon.png.
+
 JEANS (nuevo, diciembre 2026) — $39.99, tallas 30, 32, 34, 38, 40
 - Jean Baggy Acid Wash Azul (jean-acid-azul-1.webp)
 - Jean Baggy Ice Blue (jean-ice-blue-1.webp)

@@ -1,0 +1,96 @@
+/* =====================================================================
+   BLACK CLOTHES EC — Modo oscuro (html[data-theme="dark"])
+   Se activa con el botón de sol/luna del menú; por defecto sigue
+   la preferencia del sistema. Contraste de texto ≥ 4.5:1.
+   ===================================================================== */
+html[data-theme="dark"]{
+  --dark:#ece7df;--paper:#141312;--sand:#1d1b19;--muted:#b3aba0;--line:#3a3530;--accent:#d4a77a;
+  --color-fg:#ece7df;--color-muted-fg:#b3aba0;--color-accent-text:#d9ad80;
+  --bg-1:#141312;--bg-2:#1b1917;--bg-3:#221f1c;--card:#262320;
+  color-scheme:dark;
+}
+html[data-theme="dark"] body{background:var(--bg-1);color:var(--color-fg)}
+
+/* Navegación */
+html[data-theme="dark"] .nav-shell{background:#141312ee;border-color:#2c2824}
+html[data-theme="dark"] .mobile-menu{background:#171514;border-color:#2c2824}
+html[data-theme="dark"] .mobile-menu a.mm-link{border-color:#2c2824}
+html[data-theme="dark"] .mobile-menu .mm-social a,html[data-theme="dark"] .menubtn{border-color:#4a443d;color:var(--color-fg)}
+html[data-theme="dark"] .social-nav a:hover,html[data-theme="dark"] .closebtn:hover,html[data-theme="dark"] .qty button:hover{background:#2c2824;color:var(--color-fg)}
+html[data-theme="dark"] .cartbtn{background:#ece7df;color:#141312}
+html[data-theme="dark"] .cartbtn:hover{background:#d9cfc1}
+html[data-theme="dark"] .xmas-wire{stroke:#8b8178}
+
+/* Botones */
+html[data-theme="dark"] .button{background:#ece7df;color:#141312;border-color:#ece7df}
+html[data-theme="dark"] .button:hover{background:#d9b48c;border-color:#d9b48c}
+html[data-theme="dark"] .button.outline{background:transparent;color:var(--color-fg)}
+html[data-theme="dark"] .button.light{background:#ece7df;color:#141312}
+
+/* Secciones claras → tonos oscuros cálidos */
+html[data-theme="dark"] .hero{background:var(--bg-2)}
+html[data-theme="dark"] .hero p,html[data-theme="dark"] .hero-payment-note{color:var(--color-muted-fg)}
+html[data-theme="dark"] .hero-payment-note strong{color:var(--color-fg)}
+html[data-theme="dark"] .catalog{background:var(--bg-2)}
+html[data-theme="dark"] .offers{background:var(--bg-3)}
+html[data-theme="dark"] .payment-feature{background:var(--bg-2)}
+html[data-theme="dark"] .payment-feature p{color:var(--color-muted-fg)}
+html[data-theme="dark"] .payment-feature .display em{color:var(--color-accent-text)}
+html[data-theme="dark"] .payment-feature-cards article{background:var(--card);border-color:#3a3530}
+html[data-theme="dark"] .payment-feature-cards article:first-child{background:#0d0c0b}
+html[data-theme="dark"] .steps{background:var(--bg-3)}
+html[data-theme="dark"] .step{border-color:#3a3530}
+html[data-theme="dark"] .value article{border-color:#4a433b}
+html[data-theme="dark"] .pack{background:var(--card)}
+html[data-theme="dark"] .pack.feature{background:#0d0c0b}
+html[data-theme="dark"] .ship{background:var(--card)}
+html[data-theme="dark"] .ship.dark{background:#0d0c0b}
+html[data-theme="dark"] .ship-trust span{color:var(--color-muted-fg)}
+html[data-theme="dark"] .faq details{border-color:#3a3530}
+html[data-theme="dark"] .payment-offer-banner,html[data-theme="dark"] .payment-strip,html[data-theme="dark"] .ticker{background:#0d0c0b}
+
+/* Catálogo */
+html[data-theme="dark"] .filter{border-color:#4a443d;color:var(--color-fg)}
+html[data-theme="dark"] .filter:hover{border-color:#ece7df}
+html[data-theme="dark"] .filter.active{background:#ece7df;color:#141312;border-color:#ece7df}
+html[data-theme="dark"] .product-photo{background:#2a2622}
+html[data-theme="dark"] .product-badge{background:#141312e6;color:var(--color-fg)}
+html[data-theme="dark"] .quick{border-color:#ece7df;color:var(--color-fg)}
+html[data-theme="dark"] .quick:hover{background:#ece7df;color:#141312}
+
+/* Ficha, carrito y diálogos */
+html[data-theme="dark"] .product-modal,html[data-theme="dark"] .panel,html[data-theme="dark"] .messagebox{background:#1b1917;color:var(--color-fg)}
+html[data-theme="dark"] .product-modal .media{background:#24211e}
+html[data-theme="dark"] .thumbs button.active{border-color:#ece7df}
+html[data-theme="dark"] .sizes button{border-color:#4a443d;color:var(--color-fg)}
+html[data-theme="dark"] .sizes button:hover{border-color:#ece7df}
+html[data-theme="dark"] .sizes button.selected{background:#ece7df;color:#141312;border-color:#ece7df}
+html[data-theme="dark"] .colors .swatch{border-color:#1b1917;box-shadow:0 0 0 1px #5a534b}
+html[data-theme="dark"] .colors .swatch[aria-pressed="true"]{box-shadow:0 0 0 2px #1b1917,0 0 0 4px #ece7df}
+html[data-theme="dark"] .modal-note{background:#2a2622}
+html[data-theme="dark"] .size-hint{color:#ff9b85}
+html[data-theme="dark"] .panel-head,html[data-theme="dark"] .cart-bottom{border-color:#3a3530}
+html[data-theme="dark"] .cart-item{border-color:#3a3530}
+html[data-theme="dark"] .cart-item [data-remove]{color:var(--color-muted-fg)}
+html[data-theme="dark"] .qty{border-color:#4a443d}
+html[data-theme="dark"] .payment-choice{border-color:#4a443d}
+html[data-theme="dark"] .choice+.choice{border-color:#3a3530}
+html[data-theme="dark"] .messagebox textarea{background:#141312;color:var(--color-fg);border-color:#4a443d}
+html[data-theme="dark"] .closebtn{color:var(--color-fg)}
+html[data-theme="dark"] .toast{background:#ece7df;color:#141312}
+
+/* Botón de tema */
+.themebtn{width:44px;height:44px;display:grid;place-items:center;border:1px solid #cfc8bc;background:transparent;color:var(--color-fg);border-radius:50%;transition:background .2s,border-color .2s}
+.themebtn:hover{background:#ece6dc}
+.themebtn .icon{width:20px;height:20px}
+.themebtn .i-sun{display:none}
+html[data-theme="dark"] .themebtn{border-color:#4a443d}
+html[data-theme="dark"] .themebtn:hover{background:#2c2824}
+html[data-theme="dark"] .themebtn .i-sun{display:inline-block}
+html[data-theme="dark"] .themebtn .i-moon{display:none}
+@media(max-width:520px){.themebtn{width:40px;height:40px}}
+
+/* Transición suave al cambiar de tema (sin afectar a quien reduce movimiento) */
+html.theme-anim *,html.theme-anim *:before,html.theme-anim *:after{transition:background-color .3s ease,border-color .3s ease,color .3s ease!important}
+@media(prefers-reduced-motion:reduce){html.theme-anim *{transition:none!important}}
+html[data-theme="dark"] .intro p{color:var(--color-muted-fg)}
